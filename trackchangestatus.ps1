@@ -5,7 +5,7 @@
 # ------------------------------------------------------------
 
 # Set your environment URL (no trailing slash)
-$envUrl = "https://hemy-dev.crm4.dynamics.com"
+$envUrl = "https://your-dev.crm4.dynamics.com"
 
 $csvPath = "tracked_entities.csv"
 
